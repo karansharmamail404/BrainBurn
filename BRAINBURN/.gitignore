@@ -1,0 +1,12 @@
+# Build outputs
+brainburn
+brainburn.exe
+build/
+bin/
+*.o
+*.obj
+*.out
+*.dSYM/
+.DS_Store
+__pycache__/
+*.pyc

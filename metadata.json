@@ -1,0 +1,6 @@
+{
+  "name": "BRAINBURN",
+  "description": "An esoteric, minimal, low-level esoteric programming language with a 256-byte virtual machine, raw accumulator manipulation, and relative jumps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
